@@ -1,0 +1,48 @@
+{
+  "name": "insytesco-landing",
+  "description": "Sitio público de Insytes (insytesco.com) en Qwik City",
+  "engines": {
+    "node": "^18.17.0 || ^20.3.0 || >=21.0.0"
+  },
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "qwik build",
+    "build.client": "vite build",
+    "build.preview": "vite build --ssr src/entry.preview.tsx",
+    "build.server": "qwik check-client src dist && vite build -c adapters/cloudflare-pages/vite.config.ts",
+    "build.types": "tsc --incremental --noEmit",
+    "deploy": "wrangler pages deploy ./dist --project-name=insytesco",
+    "dev": "vite --mode ssr",
+    "dev.debug": "node --inspect-brk ./node_modules/vite/bin/vite.js --mode ssr --force",
+    "fmt": "prettier --write .",
+    "fmt.check": "prettier --check .",
+    "lint": "eslint \"src/**/*.ts*\"",
+    "preview": "qwik build preview && vite preview --open",
+    "serve": "wrangler pages dev ./dist --compatibility-flags=nodejs_compat",
+    "start": "vite --open --mode ssr",
+    "qwik": "qwik"
+  },
+  "devDependencies": {
+    "@builder.io/qwik": "^1.20.0",
+    "@builder.io/qwik-city": "^1.20.0",
+    "@eslint/js": "^10.0.1",
+    "@types/node": "26.0.1",
+    "@unocss/reset": "^66.7.4",
+    "eslint": "10.6.0",
+    "eslint-plugin-qwik": "^1.20.0",
+    "globals": "17.7.0",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.62.1",
+    "typescript-plugin-css-modules": "^5.2.0",
+    "undici": "^8.5.0",
+    "unocss": "^66.7.4",
+    "vite": "^7.3.6",
+    "vite-tsconfig-paths": "^6.1.1",
+    "wrangler": "^3.0.0"
+  },
+  "dependencies": {
+    "ky": "^2.0.2",
+    "marked": "^15.0.7"
+  }
+}

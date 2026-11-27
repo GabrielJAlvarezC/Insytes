@@ -1,0 +1,6 @@
+# https://developers.cloudflare.com/pages/platform/redirects/
+# URLs heredadas de WordPress
+/en/growth-partner-en/  /en/growth-partner/  301
+/feed/                  /blog/               301
+/wp-admin/*             /                    302
+/wp-login.php           /                    302
