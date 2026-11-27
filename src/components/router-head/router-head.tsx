@@ -22,8 +22,9 @@ export const RouterHead = component$(() => {
       <meta property="og:url" content={canonical} />
       <meta name="viewport" content="width=device-width, initial-scale=1.0" />
       <meta name="theme-color" content="#000000" />
-      <link rel="icon" type="image/png" href={MEDIA.favicon} />
-      <link rel="apple-touch-icon" href={MEDIA.appleTouchIcon} />
+      <link rel="icon" href="/favicon.ico" sizes="32x32" />
+      <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
+      <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
       <link rel="preconnect" href="https://fonts.googleapis.com" />
       <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
       <link
